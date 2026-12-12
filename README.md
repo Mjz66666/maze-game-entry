@@ -19,4 +19,4 @@ Run `node serve.ts` with Node 22 or later and open [localhost:8080](http://local
 | M | Toggle sound |
 | Enter | Start, continue or retry |
 
-Capture the four deterministic browser views with `node scripts/screenshot.mjs` using Playwright and Chromium. Set `PLAYWRIGHT_MODULE` to the path of an installed Playwright module when it is outside the repository.
+With Playwright available to Node and its Chromium browser installed, capture the four deterministic browser views with `node scripts/screenshot.mjs`.

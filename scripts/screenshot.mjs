@@ -3,9 +3,9 @@ import { spawn } from 'node:child_process';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:net';
 import { fileURLToPath } from 'node:url';
+import { chromium } from "playwright";
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
 const probe = createServer();
 probe.listen(0, '127.0.0.1');
 await once(probe, 'listening');
